@@ -11,3 +11,5 @@
 
 #!.yarn/cache
 .pnp.*
+.gas-report.txt
+.coverage.json
