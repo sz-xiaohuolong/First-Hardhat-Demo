@@ -13,3 +13,4 @@
 .pnp.*
 .gas-report.txt
 .coverage.json
+node_modules/
